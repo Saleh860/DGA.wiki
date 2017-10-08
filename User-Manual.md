@@ -1,12 +1,12 @@
-Quick Start Guide
+# Quick Start Guide
 
-Download 
+## Download
 
-Install
+## Install
 
-Run
+## Run
 
-Operation Scenarios
+# Operation Scenarios
 
 * Apply DGA method to a dataset and view results and their analysis
 
