@@ -1,5 +1,5 @@
-###[[Home|Home]]
+### [[Home|Home]]
 
-###[[Users' Manual|Users'-Manual]]
+### [[Users' Manual|Users'-Manual]]
 
-###[[Developers' Manual|Developers'-Manual]]
+### [[Developers' Manual|Developers'-Manual]]
