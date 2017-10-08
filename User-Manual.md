@@ -9,6 +9,13 @@ From the folder to which you extracted the source code, open the MATLAB script f
 ### Simple Example
 1. From the list of DGA methods on the left, choose 'Duval' 
 2. From the list of Datasets, choose 'dataset_8(42)    
+3. Click "Run" button and wait a few seconds.
+4. Switch between Result/Analysis Views to browse the results and their analysis
+4. a) Click on Raw Data to display the input dataset and the diagnosis produced by the 'Duval' method
+4. b) Click on Accuracy Graph to display the accuracy analysis graph which shows the percentage of correctly diagnosed faults, sorted by fault type.
+4. c) Click on the Accuracy Table to display the accuracy analysis table 
+5. While any of the result/analysis views are active, click 'Export This Result/Analysis View' to export the tabular view to an Excel sheet and the graph view to a PNG image.
+
 ## DGA Scenarios
 
 ### Apply DGA method to a dataset and view results and their analysis
