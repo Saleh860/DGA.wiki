@@ -1,4 +1,4 @@
-# Quick Start Guide
+## Quick Start Guide
 ### Download
 You may download the source code of the most recent release from the following link
 [https://github.com/Saleh860/DGA/releases](https://github.com/Saleh860/DGA/releases) 
@@ -9,20 +9,22 @@ From the folder to which you extracted the source code, open the MATLAB script f
 ### Simple Example
 1. From the list of DGA methods on the left, choose 'Duval' 
 2. From the list of Datasets, choose 'dataset_8(42)    
-# Operation Scenarios
+## DGA Scenarios
 
-## Apply DGA method to a dataset and view results and their analysis
+### Apply DGA method to a dataset and view results and their analysis
 
-## Apply multiple DGA methods to a data set and compare and analyze results
+### Apply multiple DGA methods to a data set and compare and analyze results
 
-## Apply one or more DGA methods to a a single data point entered manually
+### Apply one or more DGA methods to a a single data point entered manually
 
-## Add new dataset
+## Extensibility & Configuration Scenarios
+### Add new dataset
+
+### Edit / remove dataset
 
 ### Add new method implemented in MATLAB
 
 ### Add new method implemented in another language
 
-### Edit / remove dataset
 
 ### Edit / remove method 
