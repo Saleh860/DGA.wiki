@@ -1,11 +1,12 @@
 # Quick Start Guide
 
 ## Download
-
+You may download the source code of the most recent release from the following link
+[https://github.com/Saleh860/DGA/releases](https://github.com/Saleh860/DGA/releases) 
 ## Install
-
+Make sure you have MATLAB installed. Extract the source code from the downloaded file to any directory.
 ## Run
-
+From the folder to which you extracted the source code, open the MATLAB script file called DGA.m in MATLAB and hit the Run button. If you haven't already done so, choose 'Change Folder' to change MATLAB current folder to that containing DGA.m   
 # Operation Scenarios
 
 * Apply DGA method to a dataset and view results and their analysis
